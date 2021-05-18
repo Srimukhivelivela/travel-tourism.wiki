@@ -1,0 +1,1 @@
+As a user, I would like to receive a confirmation of ticket booking once my transaction is done, so that I can be assured of travel booking
